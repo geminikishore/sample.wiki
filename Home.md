@@ -1,0 +1,7 @@
+<html>
+
+<body>
+Sample Page
+</body>
+
+</html>
